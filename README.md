@@ -1,6 +1,6 @@
 # my_first_web_page_2026
 
-this is the repository os the activity III.
+This is the repository for Activities III and IV.
 
 ## Actions
 
@@ -12,3 +12,7 @@ this is the repository os the activity III.
 ## Actions activity iv
 
 - Added styles.css file in css folder.
+- Moved the home page styles into the shared stylesheet and linked it to index.html.
+- Added pages/about.html and linked it to the shared stylesheet.
+- Updated navigation links and active page highlighting on both pages.
+- Added About page styles and responsive layout adjustments for smaller screens.
